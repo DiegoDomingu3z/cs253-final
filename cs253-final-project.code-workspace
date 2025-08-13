@@ -23,6 +23,10 @@
 			"**/.vscode": true,
 			"**/*.o": true,
 			"**/.placeholder": true
+		},
+		"files.associations": {
+			"string.h": "c",
+			"stdio.h": "c"
 		}
 	}
 }
